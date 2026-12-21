@@ -1,8 +1,8 @@
 import requests
 from modulr_hmac.api_auth  import Signature
 
-API_KEY = "57502612d1bb2c00010000256c9568f1f7d540e085052b425d46d233"
-API_SECRET = "Y2Q0MzhmZDE2OWIzNDVkNGE5ZTczOTU3ZTAxZWY5NTc="
+API_KEY = "<YOUR_API_KEY>"
+API_SECRET = "<YOUR_API_SECRET>"
 
 url = f'https://api-sandbox.modulrfinance.com/api-sandbox/customers'
 
